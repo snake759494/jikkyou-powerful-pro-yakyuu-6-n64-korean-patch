@@ -1,0 +1,8 @@
+0@28,14,47,34|월|f=nh16 core=17 ol=18 bg=row flat
+0@76,14,95,34|일|f=nh16 core=17 ol=18 bg=row flat
+1@2,2,30,38|제|f=nh28 core=1 bg=15 ring=0
+1@50,2,110,38|쿨|dx=-14 dy=-3 f=nh28 core=1 bg=15 ring=0
+2@1,1,127,31|성적 일람|f=nh26 core=1 ol=2 bg=15
+3@1,1,127,31|능력 일람|f=nh26 core=1 ol=2 bg=15
+4@1,1,127,31|등록·말소|f=nh26 core=1 ol=2 bg=15
+5@1,1,127,31|연습 설정|f=nh26 core=1 ol=2 bg=15

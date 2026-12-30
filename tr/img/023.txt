@@ -1,0 +1,7 @@
+0@32,9,240,24|컨트롤러 팩의 게임 노트 삭제 화면|bg=63 core=50 ring=0 flat f=g11 a=m
+0@32,32,96,48|게임 노트|bg=0 core=1 ol=2 flat f=g11
+0@224,32,272,48|페이지수|bg=0 core=1 ol=2 flat f=g11
+0@0,208,32,224|종료|bg=0 core=1 ol=2 flat f=g11
+0@200,208,232,224|남음|bg=0 core=1 ol=2 flat f=g11
+18|종료|bg=0 core=17 ol=18 flat f=g11
+28|주의|bg=0 core=10+9 ol=2 f=nh23 flat sp=8

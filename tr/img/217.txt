@@ -1,0 +1,51 @@
+# pal=1
+0@4,16,45,30|뒤로|bg=60 core=51+52+53+54+55+56 ol=57 ring=1 grad f=nh14 sp=4 
+1@3,15,47,30|작전|bg=45 core=35+36+37+38+39+40 ol=41 ring=1 grad f=nh14 sp=4 
+2@3,2,47,15|전력|bg=45 core=35+36+37+38+39+40 ol=41 ring=1 grad f=nh14 sp=4 
+2@3,15,47,30|보강|bg=45 core=35+36+37+38+39+40 ol=41 ring=1 grad f=nh14 sp=4 
+3@3,8,47,23|취소|bg=29 core=19+20+21+22+23+24 ol=25 ring=1 grad f=nh14 sp=4 
+4@22,2,58,15|야수|bg=116 core=126 ol=114 sh=0,2,121;1,2,121;2,0,121;2,1,121;2,2,121 flat f=g11 sp=6 
+4@62,2,98,15|투수|bg=100 core=110 ol=98 sh=0,2,105;1,2,105;2,0,105;2,1,105;2,2,105 flat f=g11 sp=6 
+6@22,2,58,15|야수|bg=116 core=126 ol=114 sh=0,2,121;1,2,121;2,0,121;2,1,121;2,2,121 flat f=g11 sp=6 
+6@62,2,98,15|투수|bg=100 core=110 ol=98 sh=0,2,105;1,2,105;2,0,105;2,1,105;2,2,105 flat f=g11 sp=6 
+8@17,0,54,16|조정|bg=0 core=77 ol=76 ring=1 flat f=nh14 sp=5 
+9@0,0,28,16|남은|bg=0 core=241 ol=242 ring=1 flat f=g9 
+9@34,0,57,16|일|bg=0 core=241 ol=242 ring=1 flat f=g9 
+10@2,2,46,14|빈칸|bg=81 core=85 ring=0 flat f=g11 sp=6
+12@10,2,125,30|2군에서 조정할/선수를 골라 주세요|bg=79 core=65 ol=66 sh=0,2,69;1,2,69;2,0,69;2,1,69;2,2,69 flat f=g11 
+26@11,2,125,30|조정 메뉴를/골라 주세요|bg=79 core=65 ol=66 sh=0,2,69;1,2,69;2,0,69;2,1,69;2,2,69 flat f=g11 
+21|조정 메뉴|bg=0 core=40+41+42+43+44+45 ol=37 sh=0,2,46;0,3,47;1,2,46;1,3,47;2,0,46;2,1,46;2,2,46;2,3,47;3,0,47;3,1,47;3,2,47;3,3,47 grad f=nh21 a=l 
+22@24,0,46,18|일|bg=0 core=129 ol=136 ring=1 flat f=g9 
+27|터프함 회복|bg=0 core=129 ol=136 ring=1 flat f=g11 
+28|직구 강화|bg=0 core=129 ol=136 ring=1 flat f=g11 
+29|스태미나 강화|bg=0 core=129 ol=136 ring=1 flat f=g9 
+30|제구 강화|bg=0 core=129 ol=136 ring=1 flat f=g11 
+31|변화구 강화|bg=0 core=129 ol=136 ring=1 flat f=g11 
+32|야구 유학|bg=0 core=129 ol=136 ring=1 flat f=g11 
+33|타격 강화|bg=0 core=129 ol=136 ring=1 flat f=g11 
+34|수비 강화|bg=0 core=129 ol=136 ring=1 flat f=g11 
+35|주력 강화|bg=0 core=129 ol=136 ring=1 flat f=g11 
+36|어깨 강화|bg=0 core=129 ol=136 ring=1 flat f=g11 
+37@64,9,78,21|투|bg=pat8 core=239 out=227 also=227+232+226+227+229+231 ol=227 ring=1 flat f=g9 
+37@86,9,99,21|타|bg=pat8 core=239 out=227 also=227+232+226+227+229+231 ol=227 ring=1 flat f=g9 
+37@104,2,146,15|수비 위치|bg=pat8 core=239 out=228 also=228+232+226+227+229+231 ol=228 ring=1 flat f=g9 
+37@2,32,19,43|콘택|bg=pat8 core=239 out=228 also=228+232+226+227+229+231 ol=228 ring=1 flat f=g7 
+37@20,32,43,43|파워|bg=pat8 core=239 out=228 also=228+232+226+227+229+231 ol=228 ring=1 flat f=g9 
+37@44,32,60,43|주력|bg=pat8 core=239 out=228 also=228+232+226+227+229+231 ol=228 ring=1 flat f=g7 sp=-1 
+37@61,32,77,43|어깨|bg=pat8 core=239 out=228 also=228+232+226+227+229+231 ol=228 ring=1 flat f=g7 sp=-1 
+37@78,32,94,43|수비|bg=pat8 core=239 out=228 also=228+232+226+227+229+231 ol=228 ring=1 flat f=g7 sp=-1 
+37@104,32,140,43|터프함|bg=pat8 core=239 out=228 also=228+232+226+227+229+231 ol=228 ring=1 flat f=g9 
+38@52,2,75,13|제구|bg=pat8 core=255 out=244 also=244+248+242+243+245+247 ol=244 ring=1 flat f=g9 
+38@76,2,99,13|체력|bg=pat8 core=255 out=244 also=244+248+242+243+245+247 ol=244 ring=1 flat f=g9 
+38@108,2,144,13|터프함|bg=pat8 core=255 out=244 also=244+248+242+243+245+247 ol=244 ring=1 flat f=g9 
+38@13,21,28,33|투|bg=pat8 core=255 out=243 also=243+248+242+243+245+247 ol=243 ring=1 flat f=g9 
+38@4,39,31,51|구속|bg=pat8 core=255 out=244 also=244+248+242+243+245+247 ol=244 ring=1 flat f=g9 sp=2 
+39|우|bg=0 core=239 ol=227 ring=1 flat f=g9 
+40|좌|bg=0 core=239 ol=227 ring=1 flat f=g9 
+41|양|bg=0 core=239 ol=227 ring=1 flat f=g9 
+42@4,9,60,26|야수 보강|bg=37 core=39+40+41+42+43+44 ol=38 ring=1 grad f=nh13 sp=0 
+43@4,9,60,26|투수 보강|bg=53 core=55+56+57+58+59+60 ol=54 ring=1 grad f=nh13 sp=0 
+52@4,2,44,14|신전력|bg=150 keep=148+155+157+158+159 core=145 ol=149 ring=1 flat f=g11 sp=1
+53@4,2,44,14|신전력|bg=134 keep=132+139+141+142+143 core=129 ol=133 ring=1 flat f=g11 sp=1
+58@3,2,29,14|빈칸|bg=188 core=187 ring=1 flat sh=1,1,185 f=g9
+59@3,2,29,14|빈칸|bg=172 core=171 ring=1 flat sh=1,1,169 f=g9

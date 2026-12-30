@@ -1,0 +1,34 @@
+1@4,9,60,26|투수 기용|bg=37 core=39+40+41+42+43+44 ol=38 ring=1 grad f=nh13
+2@4,9,60,26|야수 기용|bg=21 core=23+24+25+26+27+28 ol=22 ring=1 grad f=nh13
+3@3,23,46,40|작전|bg=164 core=161 ol=166 ring=1 flat f=nh14 sp=5
+3@50,2,70,13|대|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@50,13,70,24|타|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@50,24,70,35|요|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@50,35,70,46|원|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@74,2,94,13|대|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@74,13,94,24|주|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@74,24,94,35|요|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@74,35,94,46|원|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@98,2,118,13|수|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@98,13,118,24|비|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@98,24,118,35|요|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@98,35,118,46|원|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@122,2,142,13|도|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@122,13,142,24|중|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@122,24,142,35|교|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+3@122,35,142,46|대|bg=164 core=167+168+169+170 ol=166 ring=1 grad f=nh9
+5@3,27,46,43|작전|bg=4 core=1 ol=6 ring=1 flat f=nh14 sp=5
+5@50,13,70,42|선/발|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh13
+5@74,2,94,13|중|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@74,13,94,23|계|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@74,23,94,33|에|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@74,33,94,43|이|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@74,43,94,53|스|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@98,2,118,13|구|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@98,13,118,23|원|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@98,23,118,33|에|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@98,33,118,43|이|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@98,43,118,53|스|bg=4 core=7+8+9+10 ol=6 ring=1 grad f=nh9
+5@74,53,94,54||bg=4
+5@98,53,118,54||bg=4
+8@2,2,110,38|컴퓨터의 작전을/설정해 주세요|bg=255 core=241 ol=242 sh=0,2,243;1,2,243;2,1,243;2,0,243;2,2,244;3,3,244;2,3,244;3,2,244 ring=2 out=242 also=243+244+245 flat f=g11

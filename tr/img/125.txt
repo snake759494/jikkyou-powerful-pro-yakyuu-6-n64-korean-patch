@@ -1,0 +1,62 @@
+# pal=1
+0@0,0,64,15|조작|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g11 sp=8
+1@0,0,64,15|컨트롤러|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g11
+2@0,0,64,15|주루|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g11 sp=8
+3@0,0,64,15|수비|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g11 sp=8
+4@0,0,64,15|타격|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g11 sp=8
+5@0,0,64,15|투구|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g11 sp=8
+6@0,0,64,15|감독|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g11 sp=8
+7@0,0,64,15|콘택트 커서|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g9
+8@0,0,64,15|낙하점 표시|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g9
+9@0,0,64,15|미트 이동|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g11
+10@0,0,64,15|변화구 표시|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g9
+11@0,0,64,15|S존 표시|bg=0 core=65 ol=66 sh=0,2,75;1,2,75;2,0,75;2,1,75;2,2,75 ring=2 flat f=g9
+15@14,3,35,14|십자|bg=pat2 core=183 out=184 ol=184 flat f=g9
+17@14,3,35,14|십자|bg=pat2 core=215 out=216 ol=216 flat f=g9
+18@1,2,35,15|수동|bg=pat2 core=174 also=175+171+172 ring=0 flat f=g11 sp=3 a=m
+19@1,2,35,15|보통|bg=pat2 core=174 also=175+171+172 ring=0 flat f=g11 sp=3 a=m
+20@1,2,35,15|표시|bg=pat2 core=174 also=175+171+172 ring=0 flat f=g11 sp=3 a=m
+21@1,2,35,15|숨김|bg=pat2 core=188 also=191+187+190 ring=0 flat f=g11 sp=3 a=m
+24@1,2,35,15|표시|bg=pat2 core=188 also=191+187+190 ring=0 flat f=g11 sp=3 a=m
+25@1,2,35,15|숨김|bg=pat2 core=174 also=175+172 ring=0 flat f=g11 sp=3 a=m
+60@1,2,35,15|표시|bg=pat2 core=190 also=191+187+188 ring=0 flat f=g11 sp=3 a=m
+61@1,2,35,15|숨김|bg=pat2 core=172 also=175+171+174 ring=0 flat f=g11 sp=3 a=m
+22@1,2,35,15|올정타|bg=pat2 core=204 also=207+203+206 ring=0 flat f=g11 sp=-1 a=m
+23@1,2,35,15|록온|bg=pat2 core=188 also=191+187+190 ring=0 flat f=g11 sp=3 a=m
+26@1,2,35,15| |bg=pat2 core=76 also=74+77+73 ring=0 flat f=g7
+26@1,2,16,9|자동|bg=pat2 core=76 also=74+77+73 ring=0 flat f=g7 a=l
+26@20,8,35,15|약골|bg=pat2 core=76 also=74+77+73 ring=0 flat f=g7 a=r
+27@1,2,35,15| |bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7
+27@1,2,16,9|자동|bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7 a=l
+27@20,8,35,15|약함|bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7 a=r
+28@1,2,35,15| |bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7
+28@1,2,16,9|자동|bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7 a=l
+28@20,8,35,15|보통|bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7 a=r
+29@1,2,35,15| |bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7
+29@1,2,16,9|자동|bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7 a=l
+29@20,8,35,15|강함|bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7 a=r
+30@1,2,35,15| |bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7
+30@1,2,16,9|자동|bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7 a=l
+30@20,8,35,15|파워|bg=pat2 core=60 also=58+61+57 ring=0 flat f=g7 a=r
+31@1,2,35,15| |bg=pat2 core=156 also=154+157+153 ring=0 flat f=g7
+31@1,2,24,9|반자동|bg=pat2 core=156 also=154+157+153 ring=0 flat f=g7 a=l
+31@20,8,35,15|약골|bg=pat2 core=156 also=154+157+153 ring=0 flat f=g7 a=r
+32@1,2,35,15| |bg=pat2 core=140 also=138+141+137 ring=0 flat f=g7
+32@1,2,24,9|반자동|bg=pat2 core=140 also=138+141+137 ring=0 flat f=g7 a=l
+32@20,8,35,15|약함|bg=pat2 core=140 also=138+141+137 ring=0 flat f=g7 a=r
+33@1,2,35,15| |bg=pat2 core=124 also=122+125+126 ring=0 flat f=g7
+33@1,2,24,9|반자동|bg=pat2 core=124 also=122+125+126 ring=0 flat f=g7 a=l
+33@20,8,35,15|보통|bg=pat2 core=124 also=122+125+126 ring=0 flat f=g7 a=r
+34@1,2,35,15| |bg=pat2 core=108 also=106+109+105 ring=0 flat f=g7
+34@1,2,24,9|반자동|bg=pat2 core=108 also=106+109+105 ring=0 flat f=g7 a=l
+34@20,8,35,15|강함|bg=pat2 core=108 also=106+109+105 ring=0 flat f=g7 a=r
+35@1,2,35,15| |bg=pat2 core=92 also=90+93+89 ring=0 flat f=g7
+35@1,2,24,9|반자동|bg=pat2 core=92 also=90+93+89 ring=0 flat f=g7 a=l
+35@20,8,35,15|파워|bg=pat2 core=92 also=90+93+89 ring=0 flat f=g7 a=r
+45@32,2,33,5||bg=0
+45@33,0,272,16|로 자동·반자동 난이도를 설정할 수 있습니다|bg=0 core=33 ol=34 sh=0,2,43;1,2,43;2,0,43;2,1,43;2,2,43 ring=2 flat f=g11 a=l
+50@2,2,62,13|돌아가기|bg=127 core=113 ol=114 flat f=g9 sp=2
+64@2,2,62,13|다음으로|bg=127 core=113 ol=114 flat f=g9 sp=2
+
+40@7,12,33,25|다음|bg=239 core=225 out=226 also=238 ol=226 ring=1 flat f=g9 a=m keep=234+229+245+246+247+248
+62@3,3,34,14|자동|bg=pat2 core=199+197 out=200 ol=200 ring=1 flat f=g9 sp=3 a=m

@@ -1,0 +1,99 @@
+# pal=177:2
+88@0,0,64,16|200구 투구|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+89@0,0,48,16|변화량 업|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+90@0,0,48,16|투수 수비|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+91@0,0,48,16|캐치볼|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+92@0,0,56,16|섀도 피칭|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+93@0,0,32,16|스윙|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+94@0,0,40,16|내외 연계|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 sp=-1 a=l
+95@0,0,40,16|투내 연계|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 sp=-1 a=l
+96@0,0,40,16|러닝|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+97@0,0,24,16|펑고|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+98@0,0,40,16|프리 배팅|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 sp=-1 a=l
+99@0,0,42,16|시트 타격|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 sp=-1 a=l
+100@0,0,42,16|상황별타격|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11c a=l
+101@0,0,24,16|롱토스|bg=0 core=65 out=66 ol=66 ring=1 flat f=g7 sp=-1 a=l
+102@0,0,32,16|스트레칭|bg=0 core=65 out=66 ol=66 ring=1 flat f=g7 a=l
+103@0,0,56,16|실전 투구|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+104@0,0,48,16|베이스 러닝|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 sp=-1 a=l
+104@48,0,56,16||bg=0
+105@0,0,50,16|언덕 대시|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+106@0,0,69,16|투수강화러닝|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+106@69,0,77,16||bg=0
+107@0,0,32,16|수영장|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+108@0,0,32,16|비전|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+109@0,0,56,16|투구폼 체인지|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11c a=l
+110@0,0,56,16|타격폼 체인지|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11c a=l
+111@0,0,40,16|미팅|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+112@0,0,56,16|투구(제구)|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+113@0,0,56,16|투구(속구)|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+114@0,0,32,16|웨이트|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+115@0,0,32,16|마사지|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+117@0,0,56,16|타격폼 체크|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+118@0,0,40,16|번트 처리|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 sp=-1 a=l
+119@0,0,48,16|투포내 연계|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11c a=l
+120@0,0,24,16|보살|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+121@0,0,24,16|특수비|bg=0 core=65 out=66 ol=66 ring=1 flat f=g7 a=l
+122@0,0,24,16|견제|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+123@0,0,24,16|특타|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+124@0,0,56,16|티 배팅|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+125@0,0,32,16|블로킹|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+126@0,0,56,16|투구폼 체크|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+127@0,0,40,16|장거리|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+128@0,0,48,16|번트 연습|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+129@0,0,40,16|밀어치기|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+130@0,0,80,16|투포내연계학습|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+131@0,0,40,16|리드 학습|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 sp=-1 a=l
+132@0,0,64,16|내외연계학습|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+133@0,0,48,16|수비전환|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+134@0,0,56,16|양타 전환|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+135@0,0,48,16|도루 연습|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+136@0,0,32,16|고기|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+137@0,0,32,16|대시|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+138@0,0,24,16|슈트|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+139@0,0,32,16|슬라이더|bg=0 core=65 out=66 ol=66 ring=1 flat f=g7 a=l
+140@0,0,40,16|H슬라이더|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11c a=l
+141@0,0,24,16|커브|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+142@0,0,40,16|슬로커브|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 sp=-1 a=l
+143@0,0,32,16|스크루|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+144@0,0,32,16|싱커|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+145@0,0,24,16|포크|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 sp=-1 a=l
+146@0,0,48,16|체인지업|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+147@0,0,40,16|V슬라이더|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11c a=l
+148@0,0,32,16|너클볼|bg=0 core=65 out=66 ol=66 ring=1 flat f=g9 a=l
+150@0,0,32,16|팜볼|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+151@0,0,24,16|휴식|bg=0 core=65 out=66 ol=66 ring=1 flat f=g11 a=l
+69@0,4,16,16|콘|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+70@0,4,16,16|파|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+71@0,4,16,16|터|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+72@0,4,16,16|주|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+73@0,4,16,16|어|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+74@0,4,16,16|수|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+75@0,4,16,16|제|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+76@0,4,16,16|속|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+77@0,4,16,16|스|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+78@0,4,16,16|변|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+79@0,4,16,16|기|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+80@0,4,16,16|체|bg=0 core=49 out=50 ol=50 ring=1 flat f=g9
+7@0,43,16,54|스|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+7@16,43,32,54|변|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+7@32,43,48,54|기|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+7@48,43,64,54|체|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+8@0,19,16,31|콘|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+8@16,19,32,31|파|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+8@32,19,48,31|터|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+8@48,19,64,31|주|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+8@64,19,80,31|어|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+8@80,19,96,31|수|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+8@96,19,112,31|제|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+8@112,19,128,31|속|bg=0 core=209 out=210 ol=210 ring=1 flat f=g9
+7@1,54,42,67|외야수|bg=0 core=223 out=221 ol=221 ring=2 sh=-2,-2,0;-2,-1,0;-2,0,0;-2,1,0;-2,2,0;-1,-2,0;-1,2,0;0,-2,0;0,2,216;1,-2,0;1,2,216;2,-2,0;2,-1,0;2,0,216;2,1,216;2,2,216 f=g9 a=c flat
+7@44,54,78,67|포수|bg=0 core=223 out=221 ol=221 ring=2 sh=-2,-2,0;-2,-1,0;-2,0,0;-2,1,0;-2,2,0;-1,-2,0;-1,2,0;0,-2,0;0,2,216;1,-2,0;1,2,216;2,-2,0;2,-1,0;2,0,216;2,1,216;2,2,216 f=g9 a=c flat
+8@1,1,42,15|내야수|bg=0 core=223 out=221 ol=221 ring=2 sh=-2,-2,0;-2,-1,0;-2,0,0;-2,1,0;-2,2,0;-1,-2,0;-1,2,0;0,-2,0;0,2,216;1,-2,0;1,2,216;2,-2,0;2,-1,0;2,0,216;2,1,216;2,2,216 f=g9 a=c flat
+8@44,1,78,15|투수|bg=0 core=223 out=221 ol=221 ring=2 sh=-2,-2,0;-2,-1,0;-2,0,0;-2,1,0;-2,2,0;-1,-2,0;-1,2,0;0,-2,0;0,2,216;1,-2,0;1,2,216;2,-2,0;2,-1,0;2,0,216;2,1,216;2,2,216 f=g9 a=c flat
+9@9,5,46,18|투수|bg=145 core=159 out=157 ol=157 ring=2 sh=-2,-2,145;-2,-1,145;-2,0,145;-2,1,145;-2,2,145;-1,-2,145;-1,2,145;0,-2,145;0,2,152;1,-2,145;1,2,152;2,-2,145;2,-1,145;2,0,152;2,1,152;2,2,152 f=g9 a=c flat
+10@89,5,126,18|포수|bg=161 core=175 out=173 ol=173 ring=2 sh=-2,-2,161;-2,-1,161;-2,0,161;-2,1,161;-2,2,161;-1,-2,161;-1,2,161;0,-2,161;0,2,168;1,-2,161;1,2,168;2,-2,161;2,-1,161;2,0,168;2,1,168;2,2,168 f=g9 a=c flat
+11@9,5,46,18|내야수|bg=177 core=191 out=189 ol=189 ring=2 sh=-2,-2,177;-2,-1,177;-2,0,177;-2,1,177;-2,2,177;-1,-2,177;-1,2,177;0,-2,177;0,2,184;1,-2,177;1,2,184;2,-2,177;2,-1,177;2,0,184;2,1,184;2,2,184 f=g9 a=c flat
+12@89,5,126,18|외야수|bg=193 core=207 out=205 ol=205 ring=2 sh=-2,-2,193;-2,-1,193;-2,0,193;-2,1,193;-2,2,193;-1,-2,193;-1,2,193;0,-2,193;0,2,200;1,-2,193;1,2,200;2,-2,193;2,-1,193;2,0,200;2,1,200;2,2,200 f=g9 a=c flat
+7@20,5,125,26|부상 발생!|bg=0 core=217+218+219+220+221+222+223 out=211 ol=211 f=nh20 grad a=m
+13@4,5,109,26|부상 발생!|bg=0 core=25+26+27+28+29+30+31 out=19 ol=19 f=nh20 grad a=m

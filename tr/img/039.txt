@@ -1,0 +1,136 @@
+9@2,2,110,19|오늘의 히어로|f=nh15 core=171+172+173+174 out=168 ol=168 sh=1,2,167;2,1,167;2,2,167 grad a=l
+13|세|f=g9
+14|롯|f=g9
+15|오|f=g9
+16|긴|f=g9
+17|다|f=g9
+18|닛|f=g9
+19|퍼|f=g9
+20|야|f=g9
+21|요|f=g9
+22|한|f=g9
+23|주|f=g9
+24|거|f=g9
+25|히|f=g9
+26|센|f=g9
+27|히로시마|f=g9
+28|고베|f=g9
+29|도쿄돔|f=g9
+30|오사카돔|f=g9
+31|지바|f=g9
+32|고시엔|f=g9
+33|요코하마|f=g9
+34|후쿠오카돔|f=g9
+35|나고야|f=g9
+36|세이부|f=g9
+37|진구|f=g9
+38|회초|f=g9 a=l
+39|회말|f=g9 a=l
+41|지방|f=g9
+42|종료|f=g9 a=l
+43|파|f=g9
+44|아|f=g9
+45|붓|f=g9
+46|열|f=g9
+47|관|f=g9
+48|스|f=g9
+49|제|f=g9
+50|칼|f=g9
+51|수|f=g9
+52|남|f=g9
+53|무|f=g9
+54|근|f=g9
+55|구|f=g9
+
+0@26,8,39,18|1|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@41,8,55,18|2|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@57,8,71,18|3|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@73,8,87,18|4|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@89,8,103,18|5|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@105,8,119,18|6|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@121,8,135,18|7|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@137,8,151,18|8|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@153,8,167,18|9|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+0@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+1@26,8,39,18|11|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@57,8,71,18|3|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@73,8,87,18|4|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@89,8,103,18|5|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@105,8,119,18|6|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@121,8,135,18|7|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@137,8,151,18|8|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@153,8,167,18|9|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+1@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+2@26,8,39,18|11|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@41,8,55,18|12|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@73,8,87,18|4|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@89,8,103,18|5|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@105,8,119,18|6|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@121,8,135,18|7|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@137,8,151,18|8|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@153,8,167,18|9|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+2@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+3@26,8,39,18|11|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@41,8,55,18|12|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@57,8,71,18|13|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@89,8,103,18|5|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@105,8,119,18|6|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@121,8,135,18|7|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@137,8,151,18|8|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@153,8,167,18|9|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+3@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+4@26,8,39,18|11|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@41,8,55,18|12|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@57,8,71,18|13|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@73,8,87,18|14|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@105,8,119,18|6|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@121,8,135,18|7|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@137,8,151,18|8|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@153,8,167,18|9|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+4@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+5@26,8,39,18|11|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@41,8,55,18|12|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@57,8,71,18|13|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@73,8,87,18|14|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@89,8,103,18|15|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@121,8,135,18|7|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@137,8,151,18|8|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@153,8,167,18|9|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+5@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+10@26,8,39,18|11|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@41,8,55,18|12|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@57,8,71,18|13|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@73,8,87,18|14|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@89,8,103,18|15|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@105,8,119,18|16|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@137,8,151,18|8|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@153,8,167,18|9|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+10@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+11@26,8,39,18|11|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@41,8,55,18|12|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@57,8,71,18|13|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@73,8,87,18|14|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@89,8,103,18|15|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@105,8,119,18|16|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@121,8,135,18|17|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@153,8,167,18|9|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+11@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+12@26,8,39,18|11|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@41,8,55,18|12|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@57,8,71,18|13|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@73,8,87,18|14|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@89,8,103,18|15|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@105,8,119,18|16|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@121,8,135,18|17|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@137,8,151,18|18|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@169,8,183,18|10|bg=6 core=2 out=3 ol=3 ring=1 flat f=g9 a=m
+12@186,8,199,18|계|bg=12 core=2 out=3 ol=3 ring=1 flat f=g7 a=m
+8@3,2,106,16|타 구장 도중 경과|bg=24 core=17 out=18 also=27 ol=18 ring=1 flat f=g11 a=m

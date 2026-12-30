@@ -1,0 +1,14 @@
+61@184,9,222,23|남은|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+61@241,9,258,23|구|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+61@184,25,222,39|최고점|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+61@241,25,258,39|점|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+61@184,41,222,55|점수|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+61@241,41,258,55|점|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+61@69,16,86,33|개|bg=pat16 core=180 out=177 also=191 ol=177 flat f=g11 a=c
+78@184,9,222,23|남은|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+78@241,9,258,23|구|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+78@184,25,222,39|점수|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+78@241,25,258,39|점|bg=pat16 core=68+79 out=65 ol=65 flat f=g11 a=c
+78@69,16,86,33|개|bg=pat16 core=180 out=177 also=191 ol=177 flat f=g11 a=c
+82@1,1,22,15|정타|bg=53 core=50 ol=49 flat f=g9 a=m
+83@1,1,22,15|중심|bg=153 core=145 ol=146 flat f=g9 a=m
